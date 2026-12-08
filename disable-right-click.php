@@ -4,6 +4,8 @@
  * Plugin URI: https://github.com/muhammad-umer99/disable-right-click
  * Description: A simple plugin to disable right-click and text selection to prevent content copying.
  * Version: 1.0
+ * Requires at least: 5.0
+ * Requires PHP: 7.0
  * Author: Muhammad Umer
  * Author URI: https://www.linkedin.com/in/muhammad-umer-abbas/
  * License: GPL2
